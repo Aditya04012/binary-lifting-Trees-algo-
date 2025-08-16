@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "build and run",
+        "type": "shell",
+        "command": "g++",
+        "args": [
+          "-std=c++17",
+          "-o",
+          "main",
+          "main.cpp"
+        ],
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "run with IO files",
+        "type": "shell",
+        "command": "./main < input.txt > output.txt"
+      }
+    ]
+  }
+  
